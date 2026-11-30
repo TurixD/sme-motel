@@ -36,7 +36,7 @@
 /* Elementos opt-in: ocultos por defecto en TODAS las pantallas; el tema los
    muestra. Así agregarlos al HTML compartido no afecta las demás vistas. */
 .app-header__logo       { display: none; }
-.mes-banner__flores-sauz { display: none; }
+.mes-banner__deco .mes-banner__flores-sauz { display: none; } /* gana a .mes-banner__deco svg */
 
 /* ══════════════════════════════════════════════════════════ FONDO + TEXTURA */
 body.tema-sauz {
@@ -121,7 +121,7 @@ body.tema-sauz .modo-btn:hover { color: #fff; border-color: var(--sauz-turq); }
 
 /* ════════════════════════════════════════════════════════ BANNER DEL MES */
 /* La guirnalda (papel picado) se queda tal cual. Solo cambian tipografía,
-   colores y las flores (por las de la referencia). */
+   colores y, solo en Día de Muertos, las flores (por las de la referencia). */
 body.tema-sauz .mes-banner__mes {
     font-family: var(--sauz-serif);
     font-weight: 500;
@@ -145,8 +145,9 @@ body.tema-sauz .mes-banner__tag {
     font-size: 15px;
     padding: 5px 16px;
 }
-/* Flores de la referencia en lugar del decorado del mes */
-body.tema-sauz .mes-banner__deco > svg:not(.mes-banner__flores-sauz) { display: none; }
+/* Día de Muertos: flores de la referencia en lugar de las flores del mes.
+   Los demás meses conservan su decorado normal. */
+body.tema-sauz .mes-banner__flores-mes { display: none; }
 body.tema-sauz .mes-banner__flores-sauz {
     display: block;
     width: 200px; height: 124px;
